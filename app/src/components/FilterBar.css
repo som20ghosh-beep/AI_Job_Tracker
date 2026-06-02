@@ -1,0 +1,97 @@
+.filter-bar {
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: var(--space-md) var(--space-xl);
+}
+
+.filter-bar-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.search-input-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+}
+
+.search-icon {
+  position: absolute;
+  left: var(--space-md);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  padding: var(--space-sm) var(--space-lg);
+  padding-left: 38px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-button);
+  font-size: 13px;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.12);
+}
+
+.filter-select-wrapper {
+  position: relative;
+}
+
+.filter-select {
+  padding: var(--space-sm) var(--space-2xl) var(--space-sm) var(--space-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-button);
+  font-size: 13px;
+  color: var(--text-muted);
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%235A7A9E' d='M3 5l3 3 3-3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  transition: all 0.2s ease;
+}
+
+.filter-select:hover {
+  border-color: var(--text-faint);
+}
+
+.filter-select:focus {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+.clear-filters-btn {
+  padding: var(--space-sm) var(--space-md);
+  font-size: 12px;
+  color: var(--accent-red);
+  border: 1px solid transparent;
+  border-radius: var(--radius-button);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.clear-filters-btn.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.clear-filters-btn:hover {
+  background: rgba(255, 76, 106, 0.1);
+  border-color: rgba(255, 76, 106, 0.3);
+}

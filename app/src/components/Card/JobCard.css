@@ -1,0 +1,186 @@
+.job-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: var(--space-md) var(--space-lg);
+  cursor: grab;
+  transition: all 0.2s ease;
+  user-select: none;
+  touch-action: none;
+}
+
+.job-card:hover {
+  border-color: rgba(30, 144, 255, 0.4);
+  box-shadow: 0 0 12px rgba(30, 144, 255, 0.08);
+  transform: translateY(-1px);
+}
+
+.job-card.dragging {
+  box-shadow: 0 8px 32px rgba(0, 245, 255, 0.15);
+  border-color: var(--accent-cyan);
+  cursor: grabbing;
+}
+
+.card-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-xs);
+}
+
+.card-company-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.portal-favicon {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.portal-globe {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.card-company {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-menu-wrapper {
+  position: relative;
+}
+
+.card-kebab {
+  font-size: 18px;
+  color: var(--text-faint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  line-height: 1;
+  transition: all 0.15s ease;
+}
+
+.card-kebab:hover {
+  color: var(--text-muted);
+  background: rgba(30, 144, 255, 0.1);
+}
+
+.card-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-button);
+  overflow: hidden;
+  z-index: 50;
+  min-width: 120px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  animation: dropdown-in 0.15s ease;
+}
+
+@keyframes dropdown-in {
+  from { opacity: 0; transform: translateY(-4px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.dropdown-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  font-size: 13px;
+  color: var(--text-primary);
+  transition: background 0.15s ease;
+}
+
+.dropdown-item:hover {
+  background: rgba(30, 144, 255, 0.1);
+}
+
+.dropdown-item.delete:hover {
+  background: rgba(255, 76, 106, 0.1);
+  color: var(--accent-red);
+}
+
+.card-job-title {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.card-job-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.card-job-link:hover {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
+.card-bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.resume-chip {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgba(30, 144, 255, 0.12);
+  border: 1px solid rgba(30, 144, 255, 0.3);
+  color: var(--accent-primary);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.card-date {
+  font-size: 10px;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.card-notes {
+  margin-top: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-subtle);
+  font-size: 11px;
+  color: var(--text-faint);
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.yes-no-badge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 230, 118, 0.12);
+  border: 1px solid rgba(0, 230, 118, 0.3);
+  color: var(--accent-green);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}

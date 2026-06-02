@@ -1,0 +1,38 @@
+.portal-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+}
+
+.portal-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-button);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.portal-option:hover {
+  border-color: var(--text-faint);
+  color: var(--text-primary);
+}
+
+.portal-option.selected {
+  border-color: var(--accent-primary);
+  background: rgba(30, 144, 255, 0.08);
+  color: var(--text-primary);
+  box-shadow: 0 0 0 2px rgba(30, 144, 255, 0.15);
+}
+
+.portal-option img {
+  border-radius: 4px;
+}
+
+.portal-globe-icon {
+  font-size: 16px;
+}
